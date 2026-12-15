@@ -24,7 +24,7 @@
 
 ## 快速开始
 
-1. 到 [Releases](https://github.com/1235840/Whcm_monitor/releases/latest) 下载最新版的 `piano_monitor_版本号.py` 和 `piano_monitor.command`，放到同一个文件夹
+1. 下载最新版的两个文件放到同一个文件夹：仓库首页的 `piano_monitor.py` + `piano_monitor.command`，或 [Releases](https://github.com/1235840/Whcm_monitor/releases/latest) 里的 `piano_monitor_版本号.py` + `piano_monitor.command`
 2. 双击 `piano_monitor.command`。首次运行会自动检查并安装缺少的环境（需要联网，约 3–10 分钟），之后启动很快
 3. 按提示粘贴琴房预约链接；第一次需要在打开的浏览器窗口里登录学校站点，登录状态会被记住
 4. 设置目标时段与目标剩余数，程序开始监控；达到目标时自动点击「开始自动分配」
